@@ -2,7 +2,7 @@
 
 **The [[480,8]] code in case 1 has dX = dZ = d = 21.** The published bounds are attained. This result concerns ideal syndrome measurement and physical qubit weight for the specified code.
 
-Qingyun Qian · The Hong Kong University of Science and Technology (Guangzhou) · [ORCID](https://orcid.org/0009-0007-5002-697X)
+Qingyun Qian · The Hong Kong University of Science and Technology (Guangzhou) · [GitHub](https://github.com/QingyunQian)
 
 [Proof and branch counts](proof.md) · [X witness](X.txt) · [Z witness](Z.txt) · [Work log](log.md) · [Redacted activity](trace/activity.md)
 

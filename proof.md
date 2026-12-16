@@ -1,6 +1,6 @@
 # Exact distance of the 480-qubit lifted Tanner code in PC-90103
 
-Qingyun Qian · The Hong Kong University of Science and Technology (Guangzhou) · [ORCID](https://orcid.org/0009-0007-5002-697X)
+Qingyun Qian · The Hong Kong University of Science and Technology (Guangzhou) · [GitHub](https://github.com/QingyunQian)
 
 **Theorem.** For case 1 of the [specified generator](https://github.com/QuantumSavory/QuantumExpanders.jl/blob/71058f87fc91c0d1f16e8932769a990b3e5609ef/test/test_lifted_quantum_tanner_table2.jl#L72-L99), the two CSS distances are
 
