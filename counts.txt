@@ -1,0 +1,18 @@
+sector X local counts 1..5: 0 0 32 108 672
+sector X, rectangles 25200, largest kernel dimension 20
+short vertices / choices / compatible / vectors with multiplicity
+0 25200 25200 5622201
+1 12089280 1073599 1634572668
+2 186852176 11042074 30485998960
+3 159115320 3731342 7496962439
+logical occurrences by weight 1..21: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 125
+first minimum in cover, weight 21: 42 44 104 105 164 165 342 345 402 405 423 426 429 433 436 449 450 456 460 470 473
+sector Z local counts 1..5: 0 0 32 108 672
+sector Z, rectangles 25200, largest kernel dimension 20
+short vertices / choices / compatible / vectors with multiplicity
+0 25200 25200 3397847
+1 12811680 1066437 1054288035
+2 187941376 11312006 18592189291
+3 160608840 3943300 4962393852
+logical occurrences by weight 1..21: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 245
+first minimum in cover, weight 21: 50 53 110 111 170 171 351 353 411 413 420 426 433 440 449 450 453 459 466 469 476

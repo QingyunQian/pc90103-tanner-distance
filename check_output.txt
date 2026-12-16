@@ -1,0 +1,18 @@
+Group elements in coordinate order: 12345 15432 21543 23451 32154 34512 43215 45123 51234 54321
+Binary ranks: 236 236
+CSS orthogonality OK, n = 480, k = 8, row weights = 12
+Independent row/column constructions match
+X syndrome rank 236, with detectors 244
+X weight 21, syndrome zero, augmented stabilizer rank 237
+Z syndrome rank 236, with detectors 244
+Z weight 21, syndrome zero, augmented stabilizer rank 237
+case systems max_nullity compatible vectors logical_le_20 hits_at_21
+sector X
+small 30240 15 4167212 777138747 0 43
+six-left 9450 3 916691 1552206 0 0
+six-right 9450 4 902975 2171540 0 0
+sector Z
+small 30240 15 4297757 586209842 0 91
+six-left 9450 4 912492 2233296 0 0
+six-right 9450 4 907617 1561271 0 0
+PASS: no logical of weight at most 20 in either sector
